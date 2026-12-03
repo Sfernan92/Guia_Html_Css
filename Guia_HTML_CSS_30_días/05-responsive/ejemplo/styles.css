@@ -1,0 +1,107 @@
+/* Colores, tipografía y modelo de caja */
+:root {
+  --fondo: #f3f7fa;
+  --superficie: #fff;
+  --tinta: #172033;
+  --acento: #155e75;
+  --borde: #a4b7c8;
+  --espacio: 1rem;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.contenedor {
+  width: min(100% - 2rem, 64rem);
+  margin-inline: auto;
+  padding-block: 1rem;
+}
+
+h1, h2, h3 { line-height: 1.2; }
+section + section { margin-block-start: 2rem; }
+a { color: var(--acento); }
+
+.libro {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: .75rem;
+  padding: var(--espacio);
+}
+
+.libro h3 { margin-block-start: 0; }
+.libro .precio { font-weight: 700; }
+.precio.descuento { color: #9a3412; }
+[data-categoria="ficcion"] { border-color: #0f766e; }
+
+table { border-collapse: collapse; }
+caption { text-align: start; font-weight: 700; }
+
+th, td {
+  border: 1px solid var(--borde);
+  padding: .5rem;
+  text-align: start;
+}
+
+label { display: block; }
+
+input, select, button {
+  max-width: 100%;
+  font: inherit;
+  padding: .4rem;
+}
+
+form > * + * { margin-block-start: .75rem; }
+
+/* Flexbox en el menú, Grid en el catálogo */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  list-style: none;
+  padding: 0;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.libro {
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.libro .precio { margin-block: auto 0; }
+
+/* Ajustes fluidos y puntos de cambio */
+h1 { font-size: clamp(2rem, 1.3rem + 3vw, 4rem); }
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.tabla-desplazable { overflow-x: auto; }
+a:hover { text-decoration-thickness: .16em; }
+
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+@media (min-width: 40rem) {
+  .catalogo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 64rem) {
+  .catalogo { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi biblioteca</title>
+  </head>
+  <body>
+    <header class="contenedor">
+      <a href="#contenido">Saltar al contenido</a>
+      <h1>Mi biblioteca</h1>
+      <nav aria-label="Principal">
+        <ul class="menu">
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#lecturas">Lecturas</a></li>
+          <li><a href="#formulario">Formulario de práctica</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contenido" class="contenedor">
+      <section id="catalogo">
+        <h2>Catálogo</h2>
+        <div class="catalogo">
+          <article class="libro" data-id="B-104" data-categoria="ficcion">
+            <h3>El jardín secreto</h3>
+            <p>Una historia de amistad y curiosidad.</p>
+            <p>Estado: Oferta</p>
+            <p class="precio descuento">15,99 €</p>
+          </article>
+          <article class="libro" data-id="B-105" data-categoria="divulgacion">
+            <h3>Guía de las aves</h3>
+            <p>Una introducción ilustrada a las aves urbanas.</p>
+            <p>Estado: Disponible</p>
+            <p class="precio">19,50 €</p>
+          </article>
+          <article class="libro" data-id="B-106" data-categoria="ficcion">
+            <h3>Viaje al centro de la Tierra</h3>
+            <p>Una expedición imaginaria bajo la superficie del planeta.</p>
+            <p>Estado: Disponible</p>
+            <p class="precio">12,50 €</p>
+          </article>
+        </div>
+      </section>
+      <section id="lecturas">
+        <h2>Lecturas</h2>
+        <div class="tabla-desplazable" tabindex="0" role="region" aria-label="Tabla de lecturas">
+          <table>
+            <caption>Seguimiento de lecturas</caption>
+            <thead>
+              <tr><th scope="col">Libro</th><th scope="col">Estado</th><th scope="col">Páginas</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>El jardín secreto</td><td>Leído</td><td>320</td></tr>
+              <tr><td>Guía de las aves</td><td>En curso</td><td>160</td></tr>
+              <tr><td>Viaje al centro de la Tierra</td><td>Pendiente</td><td>256</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section id="formulario">
+        <h2>Formulario de práctica</h2>
+        <p>Usa un correo ficticio. El formulario solo demuestra la validación del navegador.</p>
+        <form action="#formulario">
+          <div>
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" placeholder="lectora@example.com" required>
+          </div>
+          <div>
+            <label for="genero">Género favorito</label>
+            <select id="genero" name="genero">
+              <option value="ficcion">Ficción</option>
+              <option value="divulgacion">Divulgación</option>
+            </select>
+          </div>
+          <button type="submit">Probar formulario</button>
+        </form>
+      </section>
+    </main>
+    <footer class="contenedor">
+      <p>Mi biblioteca personal</p>
+    </footer>
+  </body>
+</html>
