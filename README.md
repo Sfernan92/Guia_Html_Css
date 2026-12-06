@@ -1,4 +1,3 @@
-
 # 🌐 Guía de HTML y CSS
 
 Repositorio de aprendizaje y consulta sobre **HTML y CSS**, pensado para comprender cómo se construyen las páginas web desde cero, cómo se organiza su contenido y cómo se controla su apariencia visual.
